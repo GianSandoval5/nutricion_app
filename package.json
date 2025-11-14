@@ -15,6 +15,8 @@
     "@react-navigation/bottom-tabs": "^7.4.0",
     "@react-navigation/elements": "^2.6.3",
     "@react-navigation/native": "^7.1.8",
+    "axios": "^1.6.2",
+    "zustand": "^4.4.1",
     "expo": "~54.0.23",
     "expo-constants": "~18.0.10",
     "expo-font": "~14.0.9",
@@ -43,5 +45,11 @@
     "eslint": "^9.25.0",
     "eslint-config-expo": "~10.0.0"
   },
-  "private": true
+  "private": true,
+  "author": "GianSandoval5",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/GianSandoval5/nutricion_app.git"
+  }
 }
